@@ -97,15 +97,6 @@ mitbih_arrhythmia/
 
 随机森林综合表现最佳，室早 F1 为 0.8713。
 
-## 可复现说明
 
-- 随机种子在 `src/config.py` 中固定（`RANDOM_STATE = 42`）。
-- 划分按记录独立进行：训练集与测试集来自不同记录，同一记录的心拍不会同时出现在两侧。
-- 类别不平衡通过 `class_weight="balanced"` 处理，未对测试集做重采样。
-- 重新运行 `main.py` 即可复现全部图表与指标。
 
-## 提交文件
-
-- 报告 PDF：`BMSP_Project_2315101005_龚文锐.pdf`
-- 代码 / 说明文档 PDF：`BMSP_Project_2315101005_龚文锐_Code.pdf`
 - 代码仓库（GitHub）：https://github.com/zhuangrongkai/mitbih-arrhythmia

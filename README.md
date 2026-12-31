@@ -108,4 +108,4 @@ mitbih_arrhythmia/
 
 - 报告 PDF：`BMSP_Project_2315101005_龚文锐.pdf`
 - 代码 / 说明文档 PDF：`BMSP_Project_2315101005_龚文锐_Code.pdf`
-- 源代码：本仓库，连同本 README 上传至公开 GitHub 仓库。
+- 代码仓库（GitHub）：https://github.com/zhuangrongkai/mitbih-arrhythmia
